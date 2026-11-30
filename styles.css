@@ -99,6 +99,15 @@ footer {
     border-radius: 8px;
 }
 
+.meter-img{
+    display: block;
+    margin: 1rem 1rem 1rem 0;
+    width: 300px;
+    max-width = 80%;
+    height: auto;
+    border-radius: 8px;
+}
+
 .fpga-img{
     display: block;
     margin: 1rem 1rem 1rem 0;
