@@ -25,12 +25,22 @@ header {
 
 section {
     padding: 1rem;
+    color: white;
     margin: 1rem auto;
     background: #4D0707;
     max-width: 1000px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
     border: 2px solid #C9A227;
     border-radius: 8px;
+}
+
+#Top {
+    text-align: center;
+}
+
+#Top p{
+    max-width:  400px;
+    margin-inline: auto;
 }
 
 footer {
