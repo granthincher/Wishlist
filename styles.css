@@ -99,6 +99,23 @@ footer {
     border-radius: 8px;
 }
 
+.fpga-img{
+    display: block;
+    margin: 1rem 1rem 1rem 0;
+    width: 400px;
+    max-width = 80%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.light-img{
+    display: block;
+    margin: 1rem 1rem 1rem 0;
+    width: 400px;
+    max-width = 80%;
+    height: auto;
+    border-radius: 8px;
+}
 html { scroll-behavior: smooth; }
 
 h1 a { color: inherit; text-decoration: none; margin-top: 0;}
