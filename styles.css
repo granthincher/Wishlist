@@ -1,11 +1,79 @@
 @font-face {
-  font-family: "METAL"; 
-  src: url("Fonts/metal.otf") format("opentype");
+  font-family: "retro"; 
+  src: url("Fonts/BigBlueTerm437NerdFont-Regular.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
 }
 
-h1 {
-  font-family: "METAL", Georgia, serif;
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #2B5231;
 }
+
+header {
+    background: #4D0707;
+    color: #fff;
+    padding: 1rem 0 1rem;
+    text-align: center;
+    border: 2px solid #C9A227;
+    border-radius: 8px;
+}
+
+section {
+    padding: 1rem;
+    margin: 1rem auto;
+    background: #4D0707;
+    max-width: 1000px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 2px solid #C9A227;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #0c1b4c;
+    color: #fff;
+}
+
+#to-top {
+    all: unset;    
+    font: inherit;  
+    color: inherit;
+    cursor: pointer; 
+}
+#to-top:focus-visible { outline: 2px solid gold; } 
+
+.nav-buttons button {
+    margin: 0 0.5rem;
+    padding: 0.5rem 1rem;
+    background-color: #555;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-buttons button:hover {
+    background-color: #777;
+}
+
+.tree-img{
+    display: block;
+    margin-inline: auto;
+    width: 500px;
+    height: auto;
+    border-radius: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+h1 a { color: inherit; text-decoration: none; margin-top: 0;}
+
+h1 { font-family: "retro", Georgia, serif;}

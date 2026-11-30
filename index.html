@@ -11,12 +11,43 @@
 </head>
 
 <body>
-    <h1> My Christmas List! </h1>
-        <h2> big </h2>
-            <p> Here is some text in a paragraph </p>
+    <header>
+        <h1><button id="to-top" type="button" onclick="showSection('Top')">Grant's Christmas List</button></h1>
 
-            <ul>
-            </ul>
+        <nav class="nav-buttons">
+            <button onclick="showSection('Books')">Books</button>
+            <button onclick="showSection('Clothes')">Clothes</button>
+            <button onclick="showSection('Electronics')">Electronics</button>
+            <button onclick="showSection('Music')">Music</button>
+            <button onclick="showSection('Misc')">Miscellaneous</button>
+        </nav>
+    </header>
+
+    <section id="Top">
+        <img src="Images/xmas_tree.jpeg" alt="tree" class="tree-img">
+    </section>
+
+
+    <section id="Books">
+        Books
+    </section>
+
+    <section id="Clothes">
+        Clothes
+    </section>
+
+    <section id="Electronics">
+        Electronics
+    </section>
+
+    <section id="Music">
+        Music
+    </section>
+
+    <section id="Misc">
+        Misc
+    </section>
+    
 </body>
 
 </html>
