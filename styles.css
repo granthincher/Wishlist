@@ -1,0 +1,11 @@
+@font-face {
+  font-family: "METAL"; 
+  src: url("Fonts/metal.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+h1 {
+  font-family: "METAL", Georgia, serif;
+}
