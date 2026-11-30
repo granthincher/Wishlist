@@ -90,8 +90,18 @@ footer {
     border-radius: 8px;
 }
 
+.supply-img{
+    display: block;
+    margin: 1rem 1rem 1rem 0;
+    width: 300px;
+    max-width = 80%;
+    height: auto;
+    border-radius: 8px;
+}
+
 html { scroll-behavior: smooth; }
 
 h1 a { color: inherit; text-decoration: none; margin-top: 0;}
 
 h1 { font-family: "retro", Georgia, serif;}
+h2 { font-family: "retro", Georgia, serif;}
