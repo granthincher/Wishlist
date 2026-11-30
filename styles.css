@@ -16,7 +16,7 @@ body {
 
 header {
     background: #4D0707;
-    color: #fff;
+    color: #32FF00;
     padding: 1rem 0 1rem;
     text-align: center;
     border: 2px solid #C9A227;
@@ -58,7 +58,7 @@ footer {
 .nav-buttons button {
     margin: 0;
     padding: 0.5rem 1rem;
-    background-color: #555;
+    background-color: #C9A227;
     color: white;
     border: none;
     border-radius: 5px;
@@ -74,7 +74,7 @@ footer {
 .tree-img{
     display: block;
     margin-inline: auto;
-    width: 500px;
+    width: 400px;
     max-width = 80%;
     height: auto;
     border-radius: 8px;
